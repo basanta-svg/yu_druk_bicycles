@@ -45,7 +45,7 @@ const pages: SearchItem[] = [
     href: "/service",
     keywords: "service servicing repair repairs tune up tuneup workshop mechanic puncture brakes bleed gears wheel truing suspension ebike bike fit booking book thimphu gelephu gmc mindfulness city service centre center",
   },
-  { type: "Page", title: "Our Team", subtitle: "Mechanics, fitters and riders", href: "/team", keywords: "team staff people mechanics karma pema sonam tashi dechen ugyen careers jobs" },
+  { type: "Page", title: "Our Team", subtitle: "Mechanics, fitters and riders", href: "/team", keywords: "team staff people mechanics karma pema sonam tashi dechen ugyen" },
   { type: "Page", title: "FAQ", subtitle: "Ordering, delivery, sizing, service and returns", href: "/faq", keywords: "faq questions help delivery payment returns warranty sizing test ride" },
   { type: "Page", title: "Terms & Conditions", subtitle: "Terms of sale and use", href: "/terms", keywords: "terms conditions policy privacy returns warranty legal" },
   { type: "Page", title: "Cart", subtitle: "Your selected items", href: "/cart", keywords: "cart basket bag order checkout enquiry" },

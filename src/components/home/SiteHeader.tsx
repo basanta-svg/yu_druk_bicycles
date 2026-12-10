@@ -83,7 +83,7 @@ export default function SiteHeader({ variant = "overlay", active = "Home" }: Sit
               <MenuIcon size={24} />
             </button>
             <Link href="/" aria-label="YuDruk Bicycle — home">
-              <Logo tone={solid ? "black" : "white"} className={`transition-[height] duration-300 ${compact ? "h-9" : "h-11"}`} />
+              <Logo tone={solid ? "black" : "white"} className={`transition-[height] duration-300 ${compact ? "h-8 sm:h-9" : "h-8 sm:h-11"}`} />
             </Link>
           </div>
 

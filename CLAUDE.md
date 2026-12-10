@@ -45,7 +45,7 @@ npm run start   # serve the production build
 - Icons: inline SVG components in `src/components/icons.tsx` (Lucide-style thin line). Add new icons there.
 - Browser/app icon: `src/app/icon.svg` (black rounded square, white geometric "Y", orange dot — from the logo), plus `favicon.ico` (48px PNG-in-ICO) and `apple-icon.png` (180px, full-bleed) rendered from it. Replaced the default Next.js favicon.
 - `next.config.ts` has `devIndicators: false` (hides the dev-only "N" button; errors still show).
-- Logo: `src/components/Logo.tsx` — stacked "YUDRUK / BICYCLE." used in header (14/16px), side menu (24px) and footer.
+- Logo: `src/components/Logo.tsx` — SVGs in `src/assets/Yu-Druk logo/` (2026-12-10; `tone="white"|"black"` sets the "Bicycles" text colour), used in header, side menu and footer. `app/icon.svg`, `icon.png`, `favicon.ico`, `apple-icon.png` are generated from the dragon mark (first path of the SVG).
 
 ## Site map
 

@@ -6,9 +6,7 @@ import Reveal from "@/components/home/Reveal";
 import UtilityBar from "@/components/about/UtilityBar";
 import PageTitle from "@/components/about/PageTitle";
 import TeamCard from "@/components/team/TeamCard";
-import { MailIcon } from "@/components/icons";
 import { team } from "@/data/team";
-import { CONTACT } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Our Team",
@@ -71,22 +69,6 @@ export default function TeamPage() {
                   </Reveal>
                 ))}
               </div>
-            </div>
-          </section>
-
-          {/* Join us */}
-          <section className="bg-black text-white">
-            <div className="container-x flex flex-col gap-8 py-14 md:flex-row md:items-center md:justify-between md:py-16">
-              <div className="max-w-xl">
-                <p className="eyebrow text-white/60">Careers</p>
-                <h2 className="t-h3 mt-3">Want to join the team?</h2>
-                <p className="t-body mt-4 font-sans text-white/70">
-                  We&apos;re always keen to meet mechanics and riders who love bikes. Send us a short note about yourself.
-                </p>
-              </div>
-              <a href={`mailto:${CONTACT.email}?subject=${encodeURIComponent("Joining the YuDruk team")}`} className="btn btn-primary self-start hover:bg-white hover:text-black md:self-auto">
-                <MailIcon size={16} /> Email us
-              </a>
             </div>
           </section>
         </main>
