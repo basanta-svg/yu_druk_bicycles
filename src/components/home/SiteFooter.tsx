@@ -71,6 +71,14 @@ export default function SiteFooter() {
                     {loc.email}
                   </a>
                 </li>
+                {loc.website && (
+                  <li>
+                    Website:{" "}
+                    <a href={`https://${loc.website}`} target="_blank" rel="noopener noreferrer" className="normal-case transition-colors duration-300 hover:text-accent">
+                      {loc.website}
+                    </a>
+                  </li>
+                )}
                 <li>{loc.address}</li>
                 {loc.hours.map((h) => (
                   <li key={h.days}>

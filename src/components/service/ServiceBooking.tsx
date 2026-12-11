@@ -6,6 +6,7 @@ import { LOCATIONS, whatsappLink } from "@/data/site";
 import { formatPrice } from "@/lib/format";
 import { ChatIcon } from "@/components/icons";
 import FormSelect from "@/components/FormSelect";
+import FormDate from "@/components/FormDate";
 
 type Errors = Partial<Record<"name" | "phone" | "bike", string>>;
 
@@ -90,10 +91,7 @@ export default function ServiceBooking() {
           <input name="bike" placeholder="e.g. Hardtail MTB, e-bike…" aria-invalid={!!errors.bike} aria-describedby={errors.bike ? "book-bike-error" : undefined} className={`${field} ${errors.bike ? bad : ok}`} />
           {err("bike")}
         </label>
-        <label className="block">
-          <span className={label}>Preferred date</span>
-          <input name="date" type="date" className={`${field} ${ok}`} />
-        </label>
+        <FormDate name="date" label="Preferred date" />
         <label className="block sm:col-span-2">
           <span className={label}>What needs doing?</span>
           <textarea name="notes" rows={4} placeholder="Noises, problems, anything we should know…" className={`${field} ${ok} resize-y`} />

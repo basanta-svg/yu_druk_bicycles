@@ -31,6 +31,7 @@ export type Location = {
   phoneDisplay: string;
   phoneHref: string;
   email: string;
+  website?: string; // domain only, e.g. "gmc.yudrukbicycles.bt"
   hours: { days: string; time: string }[];
   mapQuery: string; // Google Maps search for the embedded map / directions
   note: string;
@@ -46,6 +47,7 @@ export const LOCATIONS: Location[] = [
     phoneDisplay: "+975 17621421",
     phoneHref: "tel:+97517621421",
     email: "info@trekbhutan.com",
+    website: "yudrukbicycles.bt",
     hours: [
       { days: "Mon – Sat", time: "9:00 – 19:00" },
       { days: "Sunday", time: "Closed" },
@@ -61,6 +63,7 @@ export const LOCATIONS: Location[] = [
     phoneDisplay: "+975 16599999",
     phoneHref: "tel:+97516599999",
     email: "info@trekbhutan.com",
+    website: "gmc.yudrukbicycles.bt",
     hours: [
       { days: "Mon – Sat", time: "9:00 – 18:00" },
       { days: "Sunday", time: "Closed" },
